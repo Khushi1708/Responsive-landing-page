@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tamarind Lane café</title>
+<meta name="claude:search" content="A responsive landing page for Tamarind Lane, a fictional café. It shows a menu board, café features and three coffee passes in deep green and marigold.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef3ec;--ink:#15332b;--card:#fff;--board:#1d4a3c;--chalk:#f4f7f2;--gold:#f2b233;--on-gold:#2b1d00;--focus:#b3261e;
+box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f201b;--ink:#e8f0e9;--card:#172e26;--board:#24594a;--focus:#ffd66b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f201b;--ink:#e8f0e9;--card:#172e26;--board:#24594a;--focus:#ffd66b}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 .6rem}
+h1{font-size:clamp(2.5rem,7vw,5rem)}
+h2{font-size:clamp(1.8rem,4vw,2.75rem)}
+.wrap{width:min(100% - 2rem,75rem);margin-inline:auto}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem 1rem;z-index:1}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;padding-block:1rem}
+nav{display:flex;gap:1.25rem}
+nav a,.logo{display:inline-block;padding:.5rem 0}
+.logo{font:700 1.35rem "Bricolage Grotesque",sans-serif;text-decoration:none}
+section{padding-block:3rem}
+.hero{display:grid;gap:2rem;align-items:center}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.8rem 1.4rem;border:2px solid var(--ink);border-radius:999px;font-weight:600;text-decoration:none;text-align:center}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+.btn:hover{text-decoration:underline}
+.board{background:var(--board);color:var(--chalk);border:10px solid #8a5a32;border-radius:8px;padding:1.5rem}
+.board ul{list-style:none;margin:0;padding:0}
+.board li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px dashed #ffffff55}
+.features,.plans{display:grid;gap:1rem}
+.features article,.plan{background:var(--card);border-radius:12px;padding:1.5rem}
+.features article:first-child{background:var(--gold);color:var(--on-gold)}
+.plan{display:flex;flex-direction:column;border:2px solid transparent}
+.plan.best{border-color:var(--gold);border-width:4px}
+.price{font:700 2.25rem "Bricolage Grotesque",sans-serif;margin:0}
+.plan .btn{margin-top:auto}
+footer{padding-block:2rem;border-top:1px solid}
+@media (min-width:700px){
+ .plans{grid-template-columns:repeat(3,1fr)}
+ .features{grid-template-columns:1fr 1fr}
+ .features article:first-child{grid-row:span 2;align-content:end;display:grid;font-size:1.15rem}
+}
+@media (min-width:900px){
+ .hero{grid-template-columns:1.3fr 1fr;gap:4rem;padding-block:5rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+ <a class="logo" href="#main">Tamarind Lane</a>
+ <nav aria-label="Main"><a href="#why">Why us</a><a href="#passes">Coffee passes</a><a href="#visit">Visit</a></nav>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+ <section class="hero">
+  <div>
+   <h1>Slow mornings, strong coffee</h1>
+   <p>A corner café for filter coffee, warm bakes and a table you can keep as long as you like.</p>
+   <div class="actions"><a class="btn primary" href="#passes">See coffee passes</a><a class="btn" href="#visit">Plan a visit</a></div>
+  </div>
+  <div class="board">
+   <h2>Today’s board</h2>
+   <ul>
+    <li><span>South Indian filter coffee</span><span>₹90</span></li>
+    <li><span>Jaggery cold brew</span><span>₹180</span></li>
+    <li><span>Cardamom bun</span><span>₹120</span></li>
+    <li><span>Tamarind iced tea</span><span>₹140</span></li>
+   </ul>
+  </div>
+ </section>
+ <section id="why">
+  <h2>Why people stay</h2>
+  <div class="features">
+   <article><h3>Beans roasted every Monday</h3><p>We buy from small estates and roast in small batches, so your cup is never more than a week from the roaster.</p></article>
+   <article><h3>Room to work</h3><p>Fast Wi-Fi, a socket at every table and a quiet back room.</p></article>
+   <article><h3>Baked before opening</h3><p>Buns, loaves and cookies come out of our oven each morning.</p></article>
+  </div>
+ </section>
+ <section id="passes">
+  <h2>Coffee passes</h2>
+  <div class="plans">
+   <article class="plan"><h3>Taster</h3><p class="price">₹399</p><p>5 filter coffees, valid for one month.</p><a class="btn" href="#visit">Get Taster at the counter</a></article>
+   <article class="plan best"><h3>Regular</h3><p class="price">₹999</p><p>15 coffees of any kind and one free bun a week. Our most popular pass.</p><a class="btn primary" href="#visit">Get Regular at the counter</a></article>
+   <article class="plan"><h3>Desk</h3><p class="price">₹2,499</p><p>A coffee every weekday and a reserved back-room seat.</p><a class="btn" href="#visit">Get Desk at the counter</a></article>
+  </div>
+ </section>
+ <section id="visit">
+  <h2>Visit us</h2>
+  <p>14 Tamarind Lane. Open daily, 8 am to 9 pm. Passes are sold at the counter.</p>
+ </section>
+</main>
+<footer class="wrap">Tamarind Lane is a fictional café.</footer>
+</body>
+</html>
